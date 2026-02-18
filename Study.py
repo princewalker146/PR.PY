@@ -1,6 +1,6 @@
 print("Hello World")
 
-# INT
+# int
 x= 20
 print(type(x))
 # Float
