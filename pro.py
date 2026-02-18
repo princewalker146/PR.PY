@@ -29,3 +29,25 @@ print(value3)
 # NESTING LIST WITHIN TUPLE
 value4=(["Prince","Walker"],['f','b','c'])
 print(value4)
+
+# Strings In python
+stg="Simplilearn"
+print(type(stg))
+for i in stg:
+    print(i)
+    # String Slicing
+    print(stg[0:4])
+    print(stg.upper())
+# Findind
+print(stg.find('S'))
+# SPLIT METHOD
+print(stg.rpartition("0"))
+# CONCATENATING
+stg2="Good"
+stg3="Morning"
+stg4 ="All"
+value="{},{},{}".format(stg2,stg3,stg4)
+print(value)
+
+# Python Dictionaries Sets
+# Dictionary is an unordered collection of data stored of key and value
